@@ -14,7 +14,7 @@ On my own:
 
 - My blog with its interactive simulations
 - A Sudoku solver as a web app
-- A trainer for mental arithmetic and one for speed reading
+- A trainer for [mental arithmetic](https://github.com/siedan17/mental-arithmetic) and one for speed reading
 - A small desktop app that [tracks subscriptions](https://github.com/siedan17/subscription-tracker)
 
 Together with my brother:
