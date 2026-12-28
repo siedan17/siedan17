@@ -2,7 +2,7 @@
 
 I have a passion for exploring underlying principles, mostly in maths, physics, computer science and AI.
 
-I studied to become a teacher for maths and sports and taught at a middle school. Alongside teaching I did research on simulations. Since 2023 I have been at S2data in Austria, where I started as a programmer and now lead forward deployed engineering.
+I lead forward deployed engineering at S2data in Austria, where I started as a programmer in 2023. Before that I did research on simulations. I studied maths and sports to become a teacher, and also taught at a middle school.
 
 ## My blog
 
